@@ -32,7 +32,7 @@ Excel and Power BI (Desktop)
 <img width="49%" src="https://github.com/user-attachments/assets/17590713-3fa2-4ae8-934e-311d270e1813" /><img width="49%" src="https://github.com/user-attachments/assets/70740cd4-b9bc-487e-80b5-d1663f265387" />
 
 *All the sales visualizations were sales from complete deliveries, which included delivered and delayed status.*
-- Sales trend rose from July to August 2024 and continued steadily until February 2025. The trend peaked in March 2025 and gradually dropped due to a decrease in the number of orders, especially from the gold loyalty tier.
+- Sales trend rose from July to August 2024 and continued steadily until February 2025. The trend peaked in March 2025 then drastically dropped after June 2025 due to a decrease in the number of orders, especially from the gold loyalty tier.
 - Most of the overall sales were from the gold loyalty tier of 109,143.07 (56.39%) with a contribution of 265 customers (53%).
 - By category, the highest sales were cleaning at 77681.69 (40.22%) and the lowest were personal care at 20388.47 (10.56%).
 -  There were 2403 orders with complete delivery. The region with the most complete delivery status was East with 503 orders and the least was West with 459 orders.
